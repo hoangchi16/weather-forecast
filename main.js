@@ -4,7 +4,7 @@ console.log("Today's weather: ");
 console.log();
 let temperature = 26;
 let conditions = "clear";
-let sunriseTime = "5:47";
+let sunriseTime = "05:47";
 let sunsetTime = "18:03";
 
 console.log(`Current temperature: ${temperature}`);
@@ -104,3 +104,31 @@ let currentWeather = {
 console.log(`Current temperature: ${currentWeather.temperature}`);
 
 console.log(`It is currently ${currentWeather.conditions} and the temperature is ${currentWeather.temperature} Celsius degrees.`);
+
+
+////Challenge 1
+console.log();
+console.log("Challenge 1: ");
+console.log();
+
+let todayWeather = {
+
+    temperature: {
+        high: 36,
+        low: 26
+    },
+
+    conditions: "clear",
+
+    sunlight: {
+        sunriseTime: "05:47",
+        sunsetTime: "18:03"
+    }
+};
+
+console.log(`High temperature today: ${todayWeather.temperature.high}`);
+console.log(`Low temperature today: ${todayWeather.temperature.low}`);
+console.log(`Current condition: ${todayWeather.conditions}`);
+console.log(`Sunrise time today: ${todayWeather.sunlight.sunriseTime}`);
+console.log(`Today is a ${todayWeather.conditions} day. Temperatures can go as high as ${todayWeather.temperature.high} and as low as ${todayWeather.temperature.low}. The sun rose at ${todayWeather.sunlight.sunriseTime} and will set at ${todayWeather.sunlight.sunsetTime}`);
+console.log();
