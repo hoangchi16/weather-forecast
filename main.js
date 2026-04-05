@@ -89,3 +89,18 @@ if (sortedLowTemp.length % 2 == 0) {
     console.log(`Median low temperature: ${median}`);
 }
 console.log();
+
+
+////Weather object
+console.log();
+console.log("Weather Object: ");
+console.log();
+
+let currentWeather = {
+    temperature: 26,
+    conditions: "clear"
+};
+
+console.log(`Current temperature: ${currentWeather.temperature}`);
+
+console.log(`It is currently ${currentWeather.conditions} and the temperature is ${currentWeather.temperature} Celsius degrees.`);
