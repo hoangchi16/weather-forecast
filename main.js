@@ -132,3 +132,57 @@ console.log(`Current condition: ${todayWeather.conditions}`);
 console.log(`Sunrise time today: ${todayWeather.sunlight.sunriseTime}`);
 console.log(`Today is a ${todayWeather.conditions} day. Temperatures can go as high as ${todayWeather.temperature.high} and as low as ${todayWeather.temperature.low}. The sun rose at ${todayWeather.sunlight.sunriseTime} and will set at ${todayWeather.sunlight.sunsetTime}`);
 console.log();
+
+
+////Challenge 2
+console.log();
+console.log("Challenge 2:");
+console.log();
+
+var weatherForecast = [
+ {
+  day: "Today",
+  temperature: {
+    high: 55,
+    low: 32
+  },
+  conditions: "sunny",
+  astronomy: {
+    sunrise: "7:43 AM",
+    sunset: "5:09 PM"
+  }
+ },
+ {
+  day: "Saturday",
+  temperature: {
+    high: 50,
+    low: 29
+   },
+  conditions: "cloudy",
+  astronomy: {
+    sunrise: "7:44 AM",
+    sunset: "5:08 PM"
+  }
+ },
+ {
+  day: "Sunday",
+  temperature: {
+    high: 47,
+    low: 35
+   },
+  conditions: "chance of rain",
+  astronomy: {
+    sunrise: "7:45 AM",
+    sunset: "5:07 PM"
+  }
+ }
+];
+
+console.log(`Today's weather conditions: ${weatherForecast[0].conditions}`);
+console.log(`Saturday's high temperature: ${weatherForecast[1].temperature.high}`);
+console.log(`Saturday's sunrise time: ${weatherForecast[1].astronomy.sunrise}`);
+console.log(`Sunday's conditions: ${weatherForecast[2].conditions}`);
+console.log(`Sunday's sunset time: ${weatherForecast[2].astronomy.sunset}`);
+console.log();
+console.log(`${weatherForecast[2].day} is predicted to be/have ${weatherForecast[2].conditions}. Temperatures will range from ${weatherForecast[2].temperature.low} to ${weatherForecast[2].temperature.high}. On that day, the sun will rise at ${weatherForecast[2].astronomy.sunrise} and set at ${weatherForecast[2].astronomy.sunset}`);
+console.log();
