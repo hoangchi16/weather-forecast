@@ -1,11 +1,91 @@
+////Today's weather
+console.log();
+console.log("Today's weather: ");
+console.log();
 let temperature = 26;
 let conditions = "clear";
 let sunriseTime = "5:47";
 let sunsetTime = "18:03";
 
-console.log(temperature);
-console.log(conditions);
-console.log(sunriseTime);
-console.log(sunsetTime);
-
+console.log(`Current temperature: ${temperature}`);
+console.log(`Current condition: ${conditions}`);
+console.log(`Sunrise time today: ${sunriseTime}`);
+console.log(`Sunset time today:: ${sunsetTime}`);
+console.log();
 console.log(`It is currently ${conditions} and the temperature is ${temperature} Celsius degrees. Today the sun rose at ${sunriseTime} and will set at ${sunsetTime}`);
+console.log();
+console.log();
+
+
+////Weather Data
+console.log("Weather Data: ")
+console.log();
+var highTemperatures = [55, 57, 53, 47, 56, 50];
+var lowTemperatures = [33, 30, 29, 35, 31, 32];
+
+//Highest temperature
+let highestTemp = highTemperatures[0];
+
+for (let i = 0; i < highTemperatures.length; i++) {
+    if (highTemperatures[i] > highestTemp) {
+        highestTemp = highTemperatures[i];
+    }
+}
+
+console.log(`Highest temperature: ${highestTemp}`);
+
+//Lowest temperature
+let lowestTemp = lowTemperatures[0];
+
+for (let i = 0; i < lowTemperatures.length; i++) {
+    if (lowTemperatures[i] < lowestTemp) {
+        lowestTemp = lowTemperatures[i];
+    }
+}
+
+console.log(`Highest temperature: ${lowestTemp}`);
+
+//High temperature average
+let sumHighTemp = 0;
+
+for (let i = 0; i < highTemperatures.length; i++) {
+    sumHighTemp += highTemperatures[i];
+}
+
+console.log(`Average high temperature: ${sumHighTemp / highTemperatures.length}`);
+
+//Low temperature average
+let sumLowTemp = 0;
+
+for (let i = 0; i < lowTemperatures.length; i++) {
+    sumLowTemp += lowTemperatures[i];
+}
+
+console.log(`Average high temperature: ${sumLowTemp / lowTemperatures.length}`);
+
+//High temperature median
+let sortedHighTemp = highTemperatures.toSorted();
+
+if (sortedHighTemp.length % 2 == 0) {
+    let midpoint = sortedHighTemp.length / 2;
+    let median = (sortedHighTemp[midpoint - 1] + sortedHighTemp[midpoint]) / 2;
+    console.log(`Median high temperature: ${median}`);
+} else {
+    let midpoint = (sortedHighTemp.length - 1) / 2;
+    let median = sortedHighTemp[midpoint];
+    console.log(`Median high temperature: ${median}`);
+}
+
+//Low temperature median
+let sortedLowTemp = lowTemperatures.toSorted();
+
+if (sortedLowTemp.length % 2 == 0) {
+    let midpoint = sortedLowTemp.length / 2;
+    let median = (sortedLowTemp[midpoint - 1] + sortedLowTemp[midpoint]) / 2;
+    console.log(`Median low temperature: ${median}`);
+} else {
+    let midpoint = (sortedLowTemp.length - 1) / 2;
+    let median = sortedLowTemp[midpoint];
+    console.log(`Median low temperature: ${median}`);
+}
+console.log();
